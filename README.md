@@ -25,8 +25,4 @@ Veritabanı Diyagramları
  ![ER Diyagramı](Diagram.png)
  ![SQL Diyagramı](diagramSql.png)
 
-Kurulum ve Notlar
-1. `Otel.sln` dosyasını Visual Studio ile açın ve `Db.cs` içindeki SQL Server bağlantı dizesini ortamınıza göre kontrol edin.
-2. `OtelDB` veritabanı için SSMS betik sihirbazında nesne listeleme hatası alındığından, şimdilik repoda `sql/` scripti yerine şema diyagramları (`Diagram.png`, `diagramSql.png`) paylaşılmıştır; tam `.bak` yedeği boyut/repo temizliği nedeniyle GitHub'a eklenmemiştir.
-3. Derleme çıktıları (`bin/`, `obj/`) ve kullanıcı ayar dosyaları `.gitignore` kapsamında hariç tutulmuştur.
-4. Commit geçmişi teslim öncesi aynı gün içinde toplandığından değerlendirmede not olarak belirtilmiştir.
+
