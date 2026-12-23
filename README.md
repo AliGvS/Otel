@@ -14,7 +14,7 @@ Modüller ve Özellikler
 Ekran Görüntüleri
  Bölüm  Dosya 
 
- Ana Ekran  ![Ana Ekran](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-23%20072231.jpg) 
+ Ana Ekran  ![Ana Ekran](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-23%20072231_2.jpg)  
  Müşteri İşlemleri  ![Müşteri İşlemleri](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-23%20072043.png) 
  Oda İşlemleri  ![Oda İşlemleri](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-23%20072056.png) 
  Rezervasyon ![Rezervasyon](Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202026-12-23%20072108.png) 
